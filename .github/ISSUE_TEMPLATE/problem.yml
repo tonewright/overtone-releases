@@ -17,8 +17,8 @@ body:
     id: what
     attributes:
       label: What happened
-      description: What you did and what you saw.
-      placeholder: Her hair is missing after I switch outfits
+      description: What you did and what you saw. Write in English only.
+      placeholder: Her hair is missing after I switch outfits. Provide as many details as possible to help diagnose an issue.
     validations:
       required: true
   - type: input
@@ -41,4 +41,4 @@ body:
     id: file
     attributes:
       label: Report file
-      description: Drag overtone-report.zip here.
+      description: Remember to drag overtone-report.zip here or in the comment after opening the issue.
