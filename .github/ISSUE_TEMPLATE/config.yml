@@ -1,7 +1,7 @@
 blank_issues_enabled: true
 contact_links:
   - name: Guides
-    url: https://tonewright.github.io/guides.html
+    url: https://overtone.tools/guides.html
     about: Most problems are answered in When a mod does not draw right.
   - name: Discord
     url: https://discord.gg/QrD7CSGAbC
